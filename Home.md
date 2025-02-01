@@ -6,7 +6,9 @@ Welcome to the decx.press wiki.
 - Mission
 - Potential Use Cases
 - Team
-2. Technical Architecture
+2. [Technical Architecture](https://github.com/decx-press/decx-press/wiki/Technical-Architecture)
+- [Technical Decisions](https://github.com/decx-press/decx-press/wiki/Technical-Architecture#technical-decisions)
+- [Glossary of Terms & Tools](https://github.com/decx-press/decx-press/wiki/Technical-Architecture#glossary-of-terms)
 3. Working on decx.press
 - Getting Started
 - Codebase Overview
