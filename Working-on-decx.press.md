@@ -1,9 +1,3 @@
-## Table of Contents
-- [Getting Started](#getting-started)
-    - [Prerequisites](#prerequisites)
-    - [Setup](#setup)
-- [Project Directory Structure](#project-directory-structure)
-
 ## Getting Started
 
 ### Prerequisites
