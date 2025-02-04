@@ -13,12 +13,13 @@ Welcome to the decx.press wiki.
 - [Getting Started](https://github.com/decx-press/decx-press/wiki/Working-on-decx.press#getting-started)
 - [Project Directory Structure](https://github.com/decx-press/decx-press/wiki/Working-on-decx.press#project-directory-structure)
 - Style Guidelines
-- Git Flow Guidelines
 - Deployment
 - Tools and Dependencies
-### 4. Goals & Community
+### 4. [Git Flow Guidelines](https://github.com/decx-press/decx-press/wiki/Git-Flow-Guidelines)
+- [PR Best Practices](https://github.com/decx-press/decx-press/wiki/Git-Flow-Guidelines#pr-best-practices)
+### 5. Goals & Community
 - Project Roadmap
 - Contribute
-### 5. Risks & Challenges
-### 6. Vision & Future Plans
+### 6. Risks & Challenges
+### 7. Vision & Future Plans
 - Long-Term Goals
