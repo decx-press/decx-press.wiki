@@ -19,7 +19,7 @@ When `dEKService.press()` is called, the steps are:
 1. **Encrypt & Store for Each Node** by reviewing the events in the sorted path and verifies if it is a leaf node or internal node. For leaf nodes, it encrypts it as a single character. For internal nodes, it encrypts a JSON array of two child-hash strings. It uses an [Elliptic Curve Integrated Encryption Scheme (ECIES)](#ecies) service to encrypt the contents of each node with the sender's public key. Then it calls `storeEncryptedData(hash, encryptedContent)` on the `decxDAG` contract to store the resulting ciphertext on-chain for that node's hash.
 1. **Return a Final Hash** which represents the unique fingerprint of the entire content.
 
-### Releasubg & Decrypting Content
+### Releasing & Decrypting Content
 When `dEKService.release(finalHash)` is called, the steps are:
 1. **Get Encryption Path** by calling `getEncryptionPath(finalHash)`, which traverses the `decxDAG` to find all node hashes (leaf and internal) involved in producing the hash. Each node in the path leads to child nodes via `getComponent(hash)` until it finds a leaf (a pair with a zero hash in the second position) or there are no more unvisited children.
 1. **Retrieve & Decrypt Encrypted Nodes** by checking the most recently published ciphertext for each node on-chain via the `EncryptedDataStored` events. It then uses `ECIESService.decryptCharacter()` or `ECIESService.decryptPairs()` and stores the results in `contentMap` or `pairMap` respectively.
